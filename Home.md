@@ -1,3 +1,5 @@
+![OrderLogoHolder](OrderLogoPlaceholder)
+
 # Welcome to the The MSU Order wiki!
 
 Here you can find wiki entries and stories for our members the Jedi and the Sith factions.
