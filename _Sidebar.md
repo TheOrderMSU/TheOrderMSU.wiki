@@ -4,6 +4,6 @@
 
 [Roleplay Guide](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Roleplay-Guide)
 
-[The Order Family Tree](https://theordermsu.github.io/TheOrderMSU/)
+<a href="https://theordermsu.github.io/TheOrderMSU/" target=_blank>The Order Lineage</a>
 
 [The Order Timeline](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Order-Timeline)
