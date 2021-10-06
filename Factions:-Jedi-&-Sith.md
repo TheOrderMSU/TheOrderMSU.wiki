@@ -1,7 +1,7 @@
 Factions: Jedi & Sith
 
 # Jedi
-### Padawan
+### [https://github.com/TheOrderMSU/TheOrderMSU/wiki/Padawan](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Padawan)
 
 # Sith
 ### Acolyte
