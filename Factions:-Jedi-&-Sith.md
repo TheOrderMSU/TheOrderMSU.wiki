@@ -20,6 +20,8 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Sigil Eldaki](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)
 
+[Yathel'con te D'mori](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Yathel)
+
 ***
 
 # Sith
