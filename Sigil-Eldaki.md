@@ -1,20 +1,16 @@
-# SIGIL ELDAKI
-
-![Sigil-portrait.png](https://github.com/TheOrderMSU/TheOrderMSU/blob/gh-pages/characters/sigil/Sigil-portrait.png)
+![Sigil-portrait.png](Sigil-portrait.png)
 
 >“What if I fall to the Dark Side?" is a question many younglings ask. My response is to look at what you are asking. If you fear falling to the Dark Side, you are already falling. Catch yourself, stop your fall. Climb higher than you were. You will catch yourself faster each time and climb higher than you ever thought possible."
 >
 >— Sigil Eldaki to younglings at the Jedi Temple
 
 
-| BIOGRAPHICAL INFORMATION  | |
+| | BIOGRAPHICAL INFORMATION  |
 | --- | --- |
-| **Homeworld** | Phiroth |
+| **Homeworld** |  Phiroth |
 | **Born:** | 390 ABY |
 | **Died:** | N/A |
-
-| PHYSICAL DESCRIPTION | |
-| --- | --- |
+| | **PHYSICAL DESCRIPTION**  |
 | **Species:** | Mirialan |
 | **Gender:** | male |
 | **Height:** | 1.82 meters |
@@ -22,16 +18,12 @@
 | **Hair color:** | black |
 | **Eye color:** | violet |
 | **Skin color:** | green |
-
-| CHRONOLOGICAL AND POLITICAL AFFILIATIONS | |
-| --- | --- |
+| | **CHRONOLOGICAL AND POLITICAL AFFILIATIONS**  |
 | **Era(s):** | New Republic, Old Republic (Great Galactic War), Ruusan Reformation, New Republic |
 | **Affiliation:** | Jedi Order, Galactic Republic |
 | **Master:** | Izen |
 | **Apprentice(s):** | Yarne’coatl, Leezeran, Nabi, Llaphuiz, Delara |
-
-| FAMILY| |
-| --- | --- |
+| | **FAMILY** |
 | **Father:** | Kaito T'Nara |
 | **Mother:** | Madoka Eldaki |
 | **Brother:** | Tu'riel T'Nara (twin) |
@@ -39,7 +31,6 @@
 
 
 ***
-
 
 ## Introduction
 
@@ -50,7 +41,6 @@ Sigil is an accomplished Jedi healer, possessing significantly enhanced Force He
 A mainly defensive duelist during his padawan and knight training, Sigil prefered using defensive lightsaber forms, such as Soresu, to force his opponent to wear themselves down. Upon receiving his training for masterhood, Sigil became a more aggressive duelist, focusing on Ataru, Shien, and dagger styles. Sigil has earned high commendations from former Jedi Battlemater Daelan.
 
 Though he was forced through grueling Dark Side teachings as a child, Sigil has been left with a sometimes ambiguous sense of the Jedi Code. Many years later, Sigil now follows the path of the Cosmic Force.
-
 
 ### Childhood
 
@@ -87,7 +77,7 @@ Sigil pleads for negotiations, not wanting any more harm to come to his citizens
 
 Weeks later, Sigil manages to acquire transport and escape his colony. He heads deeper into the Outer Rim to escape his brother’s searches. Coruscant turns its back on him, charges of treason flying from the mouths of his former compatriots. They say that Sigil knew of the impending invasion and let Tu'riel attack the capital.
 
-## The Lost Years
+### The Lost Years
 
 For two years Sigil remains in exile in the Outer Rim. Sigil blames himself for the fate of his planet. He bounces between odd jobs while helping those in need. Little comes back to him, living a thankless life among the disenfranchised and downtrodden. False friendships and romantic betrayals follow Sigil from planet to planet. Sigil becomes emaciated and falls into a deep depression.
 
@@ -118,7 +108,7 @@ When the fighting subsides, the planetary leaders appear on the holonet screens.
 
 Battered and exiled, he arrives on Coruscant where the Jedi Temple awaits him.
 
-## Rejoining the Jedi Order and Reuniting with Grandmaster Izen
+### Rejoining the Jedi Order and Reuniting with Grandmaster Izen
 
 Upon arriving at the Jedi Temple, Sigil was greeted on the steps by the Grandmaster of the Jedi Order, Izen. The Kel-dor Jedi greeted Sigil warmly, as one would an old friend returning from a journey. It would not be for several years that Sigil would know why.
 
