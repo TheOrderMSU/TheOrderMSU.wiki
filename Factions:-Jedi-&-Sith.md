@@ -3,7 +3,7 @@ Factions: Jedi & Sith
 ***
 
 # Jedi
-### [Padwan](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Padawan)
+[Sigil Eldaki](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)
 
 ***
 
