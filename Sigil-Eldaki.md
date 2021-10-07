@@ -6,7 +6,7 @@
 
 
 | | BIOGRAPHICAL INFORMATION  |
-| --- | --- |
+| :--- | :--- |
 | **Homeworld** |  Phiroth |
 | **Born:** | 390 ABY |
 | **Died:** | N/A |
@@ -60,9 +60,6 @@ Sigil returned home to his mother, Madoka Eldaki, then senator for Phiroth and a
 
 When he was 20 (410ABY) his mother died in a catastrophic inter-orbital transport accident. Many hundreds died. While the turmoil unfolded, Sigil reluctantly stepped into her position. The following year he was elected formally. The colony thrived under Sigil’s watch. He bolstered the arts and medical sciences of the colony. For four years society flourished and Phiroth became a shining beacon for healthy life and culture in the Outer Rim.
 
-![alt_text](images/image3.png "image_tooltip")
-Phiroth during Sigil's senatorial days.
-
 During this time he became reacquainted with the Jedi Order through various workings. At one point after a Senate session, he was approached by Jedi Knight Yathel, who knew of Sigil’s Force sensitive nature and could see the training, and invited him to come back into the folds of the Order. It was a rather unorthodox request for one who had been gone from the Order for so long, much less raised on Sith teachings. Yathel was confident, though. He could sense nothing but good intentions in Sigil and his actions, on and for Phiroth, bolstered those intentions. Sigil declined the master’s offer, insisting that he needed to be with his people on Phiroth. The master accepted the rejection, stating that the Order would be there for him should the senator ever need them.
 
 ### War on Phiroth
@@ -90,9 +87,6 @@ He could never recall the exact nature of the vision, as the Force works in myst
 >“Is that?… How dare you use father’s blade against me!”
 >
 >Tu’riel in his battle against Sigil
-
-![alt_text](images/image4.png "image_tooltip")
-Dawn rises on Phiroth on the day Sigil returns.
 
 Sigil claws his way out of the gutter, slowly recovering and making his way back to Phiroth. There he returns to his mother’s home. It is long abandoned and covered in dust, more a monument than living space. Sigil walks to the living quarters and opens an old locked trunk. There in silver and onyx lies pieces of his father’s lightsaber. Sigil rebuilds the old weapon and silver light illuminates the room. From muscle memory flow katas long forgotten. The familiar patterns of the Force channel their way through Sigil’s body.
 
@@ -167,9 +161,6 @@ Upon acquiring the holocron, Sigil and his vessel were set upon by a group of da
 Laser-fire from the attack craft struck the hyperdrive, damaging it. However, Sigil still risked activated the system as the Aing-Tii creature began to use the Force Power known as Fold Space to remove them from the laser-fire.
 
 The Aing-Tii activated his Force Power and in the inbetween real space and the Folded Space, the hyperdrive activated and exploded. The explosion killed the creature. Sigil's ship is sent out of control, tumbling through hyperspace that appears very different from anything Sigil had seen before. The Jedi slipped in and out of consciousness.
-
-![alt_text](images/image5.png "image_tooltip")
-_Force-folded hyperspace._
 
 ### The Past is my Future
 
@@ -416,4 +407,4 @@ _Crystals_
 
 ### Behind the Scenes
 
-Information out of charcter
+Information out of character
