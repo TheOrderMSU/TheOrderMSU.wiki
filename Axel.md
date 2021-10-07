@@ -45,4 +45,4 @@ One day while on a mission to a planet that wasn't where he coordinates said it 
 
 ### Behind the Scenes
 
->Information out of character
+Axel is played by Trevor Herald.
