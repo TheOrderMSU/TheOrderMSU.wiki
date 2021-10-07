@@ -20,7 +20,7 @@
 | **Era(s):** | - |
 | **Affiliation:** | Jedi Order |
 | **Master:** | Kannur, Rhyme |
-| **Apprentice(s):** | Axel |
+| **Apprentice(s):** | [Axel](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Axel) |
 | | **FAMILY** |
 | **Father:** | Kaito T'Nara |
 | **Mother:** | Madoka Eldaki |
