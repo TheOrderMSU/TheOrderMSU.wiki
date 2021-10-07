@@ -19,7 +19,7 @@
 | | **CHRONOLOGICAL AND POLITICAL AFFILIATIONS**  |
 | **Era(s):** | - |
 | **Affiliation:** | Jedi Order |
-| **Master:** | Aksoren |
+| **Master:** | [Aksoren Ral](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Aksoren-Ral) |
 | **Apprentice(s):** | - |
 | | **FAMILY** |
 | **Father:** | - |
