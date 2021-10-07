@@ -22,6 +22,8 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Yathel'con te D'mori](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Yathel)
 
+[Zerold](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Zerold)
+
 ***
 
 # Sith
