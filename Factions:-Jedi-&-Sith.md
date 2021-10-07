@@ -5,9 +5,30 @@ The Sith are split into several divisive groups and war among themselves and wit
 ***
 
 # Jedi
+
+[Aksoren Ral](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Aksoren-Ral)
+
+[Axel](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Axel)
+
+[Izen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Izen)
+
+[Khairyn Arbitrium](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Khairyn-Arbitrium)
+
+[Kreed](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Kreed)
+
+[Rhyme](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Rhyme)
+
 [Sigil Eldaki](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)
 
 ***
 
 # Sith
 ### Acolyte
+
+# Other Factions and Entities
+
+### The Fallen
+
+[The Brother]()
+
+[The Sister]()
