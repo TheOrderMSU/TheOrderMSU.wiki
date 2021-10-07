@@ -14,7 +14,7 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Khairyn Arbitrium](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Khairyn-Arbitrium)
 
-[Kreed](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Kreed)
+[Branyx "Kreed" Nopur](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Kreed)
 
 [Rhyme](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Rhyme)
 
@@ -22,7 +22,7 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Yathel'con te D'mori](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Yathel)
 
-[Zerold](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Zerold)
+[Zerold Kynnovan](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Zerold)
 
 ***
 
