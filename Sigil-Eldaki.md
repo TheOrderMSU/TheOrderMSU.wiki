@@ -1,4 +1,4 @@
-![https://github.com/TheOrderMSU/TheOrderMSU/blob/gh-pages/characters/sigil/Sigil-portrait.png](Sigil-portrait.png)
+![Sigil Eldaki](https://github.com/TheOrderMSU/TheOrderMSU/blob/gh-pages/characters/sigil/Sigil-portrait.png)
 
 >“What if I fall to the Dark Side?" is a question many younglings ask. My response is to look at what you are asking. If you fear falling to the Dark Side, you are already falling. Catch yourself, stop your fall. Climb higher than you were. You will catch yourself faster each time and climb higher than you ever thought possible."
 >
