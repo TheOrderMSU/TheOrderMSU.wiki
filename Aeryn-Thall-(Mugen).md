@@ -1,4 +1,4 @@
-![Aeryn Thall](aeryn-thall.png)
+![Aeryn Thall](https://github.com/TheOrderMSU/TheOrderMSU/blob/gh-pages/characters/aeryn-thall/aeryn-thall.png)
 
 **Aeryn Thall**
 
