@@ -29,6 +29,9 @@ The Sith are split into several divisive groups and war among themselves and wit
 ***
 
 # Sith
+
+[Deus](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sturg-Draco'Deus), (Sturg Draco'Deus)
+
 [Mugen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Aeryn-Thall-(Mugen)), see [Aeryn Thall](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Aeryn-Thall-(Mugen))
 
 # Other Factions and Entities
