@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you for your interest in contributing to the Order Wiki project. Anyone in the MSU Order past or present may contribute to the wiki.
 
 ### How To Contribute
