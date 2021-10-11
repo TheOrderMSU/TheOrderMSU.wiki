@@ -1,3 +1,5 @@
+# Contributing
+
 Thank you for your interest in contributing to the Order Wiki project. Anyone in the MSU Order past or present may contribute to the wiki.
 
 ### How To Contribute
@@ -45,4 +47,4 @@ If you need assistance, there are many people who will gladly lend the assistanc
 
 1. Profanity. Any usage of profanity should be with the PG-13 guidelines and only used within a direct quote by a character.
 
-2. Violence & Gore. Please keep within the guidelines of what is shown within the movies and animated series. If you couldn't show it during afternoon cartoons, don't write it here.
+2. Violence & Gore. Please keep within the PG-13 guidelines of what is shown within the movies and animated series. If you couldn't show it during afternoon cartoons, don't write it here.
