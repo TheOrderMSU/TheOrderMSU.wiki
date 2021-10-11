@@ -16,7 +16,7 @@
 
 ***
 
-[Contributing to the Wiki]()
+[Contributing to the Wiki](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Contributing)
 
 ***
 
