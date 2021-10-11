@@ -16,4 +16,8 @@
 
 ***
 
+[Contributing to the Wiki]()
+
+***
+
 [To-Do List](https://github.com/TheOrderMSU/TheOrderMSU/wiki/To-Do-LIst)
