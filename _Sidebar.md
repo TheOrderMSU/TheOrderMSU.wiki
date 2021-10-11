@@ -8,6 +8,12 @@
 
 [The Order Timeline](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Order-Timeline)
 
+**Roleplay Seasons:**
+
+[Season 1: The War of the Storms](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-War-of-the-Storms)
+
+[Season 2: The Rise of the Fallen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Rise-of-the-Fallen)
+
 ***
 
 [To-Do List](https://github.com/TheOrderMSU/TheOrderMSU/wiki/To-Do-LIst)
