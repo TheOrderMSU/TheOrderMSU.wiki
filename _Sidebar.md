@@ -1,6 +1,10 @@
 [Home](https://github.com/TheOrderMSU/TheOrderMSU/wiki)
 
-[Factions: Jedi & Sith](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Factions:-Jedi-&-Sith)
+[Jedi](https://github.com/TheOrderMSU/TheOrderMSU/wiki/jedi)
+
+[Sith](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sith)
+
+[Other Factions & Entities](https://github.com/TheOrderMSU/TheOrderMSU/wiki/other-factions)
 
 [Roleplay Guide](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Roleplay-Guide)
 
