@@ -26,7 +26,7 @@
 
 [Season 2: The Rise of the Fallen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Rise-of-the-Fallen)
 
-[Season 3: The Apexium Invasion]() - non-canonical
+[Season 3: The Apexium Invasion](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Apexium-Invasion) - non-canonical
 
 [Season 4: The Exile of the Jedi Order]()
 
