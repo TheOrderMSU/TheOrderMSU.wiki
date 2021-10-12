@@ -2,8 +2,6 @@ There are other factions and entities that ally or set themselves against both t
 
 ***
 
-# Other Factions and Entities
-
 ### The Fallen
 
 [The Brother]()
