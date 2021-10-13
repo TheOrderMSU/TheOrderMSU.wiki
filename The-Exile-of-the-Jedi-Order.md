@@ -32,3 +32,7 @@ _more to be added_
 - Rhyme sends several Jedi on a wild adventure dubbed _Operation Midsummer_.
 
 - Sigil resumes his Senatorial duties, acting as liaison between the new Sith lead Republic and the Jedi Order.
+
+- Lord Stryder discovers and claims the Imperial super-weapon, The Eclipse.
+
+- Lord Stryder and Xenodan craft a virus that wipes out the Hutts. They form neutral territory called Union Space.
