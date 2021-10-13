@@ -6,6 +6,7 @@
 ![image.jpg](https://github.com/TheOrderMSU/TheOrderMSU/blob/gh-pages/union-space/union-space.png)
 
 # Q15:
+> These numbers refer to the grid of the galactic map.
 
 ### Algarian
 
