@@ -9,7 +9,7 @@ Fleeing the near total annihilation of the Jedi, alternate versions of this univ
 
 Darth Casficus, originally known as Natsirt Din ([Yahtel](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Yathel)'s master), had risen to power after his universe's version of Order 66 had failed. The Jedi then publicly executed Emperor Palpatine. Acquiring Darth Plagueis' research, Casficus completed it and gained immortality.
 
-Tu'riel ([Sigil](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)'s brother), now at full power thanks to his father's experiments, was slowly burning from the inside out due to the dark side virus coursing through his veins. He swore himself to Casficus in exchange for the secrets to keep himself alive.
+Tu'riel ([Sigil](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)'s brother), now at full power thanks to his father's experiments, was slowly burning from the inside out due to the dark side virus coursing through his veins. He swore himself to Casficus in exchange for the secrets to keep himself alive. In the meantime, he uses an enhanced version the Dark Side power Force Drain to sustain his power.
 
 Together these two Sith, and their Apexium of dark siders, waged war against this universe's Jedi and Sith as well as refugee's from their universe, including Light-aligned versions of Shadow, Rahn Uthsan ([Savage](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Savage)), and others.
 
