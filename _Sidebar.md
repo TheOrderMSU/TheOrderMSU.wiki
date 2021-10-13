@@ -28,7 +28,7 @@
 
 [Season 3: The Apexium Invasion](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Apexium-Invasion) - non-canonical
 
-[Season 4: The Exile of the Jedi Order]()
+[Season 4: The Exile of the Jedi Order](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Exile-of-the-Jedi-Order)
 
 [Season 5: Savage, Devourer of Worlds]()
 
