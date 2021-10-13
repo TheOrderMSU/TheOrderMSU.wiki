@@ -1,4 +1,4 @@
-> c. 435 - 440 ABY
+> c. 435 - 440 ABY [_citation needed_]
 
 ### Notable Events:
 
@@ -14,7 +14,7 @@
 - Izen takes more people to Mortis for "training"
 - Savage begins to consume the Force of living beings and uses this power to wipe out all living beings from entire planets, beginning with Coruscant
 - Izen attempts to contact Sigil but is unable and proceeds fights Savage alone. Izen is defeated.
--
--
+- Xenodan crafts a weapon to use against Savage
+- Ok'dakie, seeking an increase in power, seeks out Nathyra, who gives her a potion to enhance force powers
 - Savage is defeated by Yathel, Nathyra, and his inner self
 - Nathyra seizes control of the Sith and the Republic
