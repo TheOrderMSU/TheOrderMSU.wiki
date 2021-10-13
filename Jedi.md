@@ -22,6 +22,8 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Sigil Eldaki](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)
 
+[Xenodan](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Xenodan)
+
 [Yathel'con te D'mori](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Yathel)
 
 [Zerold Kynnovan](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Zerold)
