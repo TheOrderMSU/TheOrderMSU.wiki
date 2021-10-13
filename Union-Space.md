@@ -1,3 +1,5 @@
+> Union Space (formerly known as Hutt Space) that has been turned into a neutral territory. The Hutts that previously occupied this region of space have been all but wiped out and their criminal organizations broken and scattered. Master Xenodan and Lord Stryder are the current arbitrators of this region. 
+
 # Planets under Union control
 > From the logs of Master Xenodan and Lord Stryder
 
