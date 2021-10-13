@@ -30,7 +30,7 @@
 
 [Season 4: The Exile of the Jedi Order](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Exile-of-the-Jedi-Order)
 
-[Season 5: Savage, Devourer of Worlds]()
+[Season 5: Savage, Devourer of Worlds](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Savage,-Devourer-of-Worlds)
 
 [Season 6: From the Ashes of a Ruined Galaxy]()
 
