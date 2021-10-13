@@ -32,7 +32,7 @@
 
 [Season 5: Savage, Devourer of Worlds](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Savage,-Devourer-of-Worlds)
 
-[Season 6: From the Ashes of a Ruined Galaxy]()
+[Season 6: From the Ashes of a Ruined Galaxy](https://github.com/TheOrderMSU/TheOrderMSU/wiki/From-the-Ashes-of-a-Ruined-Galaxy)
 
 ***
 
