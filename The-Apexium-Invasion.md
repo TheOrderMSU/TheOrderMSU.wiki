@@ -24,6 +24,7 @@ Tu'riel, overzealous in his powers and desperate to escape, tore through Jedi an
 ### Other Notable Characters:
 - Ho-no, Sith version of Ok'dakie
 - Branyx, Sith version of [Kreed](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Kreed)
+- Maldovo
 
 ### Notable Deaths
 - Aetheros, at the hands of Ho-no
