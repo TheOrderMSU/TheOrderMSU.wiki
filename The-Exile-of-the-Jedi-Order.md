@@ -1,3 +1,11 @@
+***
+
+> ERROR: INCOMPLETE INFORMATION!
+>
+> _Information in this article needs updating and clarification._
+
+***
+
 > c. 430 - 435 ABY [citation needed]
 
 After the extensive War of the Storms and destruction wrought by the Fallen in its wake, The Republic blames the Jedi for failing in their duties of protection. The Republic Senate is full of heated debates.
