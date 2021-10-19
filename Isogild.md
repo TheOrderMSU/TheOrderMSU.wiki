@@ -1,4 +1,4 @@
-![image.jpg](image.jpg)
+![Isogild](https://github.com/TheOrderMSU/TheOrderMSU/blob/gh-pages/characters/isogild/isogild.png)
 
 **Isogild**
 
