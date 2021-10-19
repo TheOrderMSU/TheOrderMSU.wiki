@@ -46,7 +46,9 @@ Isogild was taught the ways of the force as a Jedi youngling. He was given a mas
 
 ### Powers and Abilities
 
-> Powers and Abilities
+### Additional Information
+
+Isogild's saber is named "Sickle" and can telepathically communicate with Isogild. 
 
 ***
 
