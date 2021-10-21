@@ -5,27 +5,27 @@
 
 | | BIOGRAPHICAL INFORMATION  |
 | --- | --- |
-| **Homeworld** |  - |
-| **Born:** | - |
-| **Died:** | - |
+| **Homeworld** |  Tython |
+| **Born:** | 25,768 BBY |
+| **Died:** | N/A, Currently Alive |
 | | **PHYSICAL DESCRIPTION**  |
-| **Species:** | - |
-| **Gender:** | - |
-| **Height:** | - |
-| **Mass:** | - |
-| **Hair color:** | - |
-| **Eye color:** | - |
-| **Skin color:** | - |
+| **Species:** | Human |
+| **Gender:** | Male |
+| **Height:** | 6' 9" |
+| **Mass:** | 343 lbs. |
+| **Hair color:** | Black |
+| **Eye color:** | Blue |
+| **Skin color:** | Caucasian Tan |
 | | **CHRONOLOGICAL AND POLITICAL AFFILIATIONS**  |
-| **Era(s):** | - |
-| **Affiliation:** | - |
-| **Master:** | - |
+| **Era(s):** | Pre-Republic, Old Republic, Post Empire |
+| **Affiliation:** | Je'daii, later Jedi |
+| **Master:** | Izen, Lucian |
 | **Apprentice(s):** | - |
 | | **FAMILY** |
-| **Father:** | - |
-| **Mother:** | - |
-| **Brother:** | - |
-| **Sister:** | - |
+| **Father:** | Kel [Clan Name Redacted] |
+| **Mother:** | Alia [Clan Name Redacted] |
+| **Brother:** | Relmara [Clan Name Redacted] |
+| **Sister:** | Fel'harrod [Clan Name Redacted] |
 
 
 ***
@@ -139,7 +139,22 @@ Xenodan believes entirely in doing the right thing even if that winds up damning
 
 ### Powers and Abilities
 
-> Powers and Abilities
+'Only the dead fight fair.'
+
+Utilizing technology and conventional weapons as well as using the Force to supplement what those can't replicate Xenodan fights unpredictably and ruthlessly.
+
+- Expert Marksman
+- Ace Pilot
+- Skilled Technician
+- Expert Demolition Tech
+- Competent Hacker
+- Master of all Seven Forms of Lightsaber Combat
+- Master of Jar'Kai
+- Exotic Melee Weapons expert
+
+His Force powers are more limited but his four stand out abilities are Dissipating Energy, Enhancing his own attributes and senses, healing himself and Force defense against external influences and corruption. His talents in telekinesis are mostly defensive in nature to resist uses of it against him.
+
+In addition to his suit of Mandalorian armor and Lightsaber he typically carries a slew of more mundane weapons and equipment.
 
 ***
 
