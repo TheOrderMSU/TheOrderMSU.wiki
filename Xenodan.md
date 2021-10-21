@@ -139,7 +139,7 @@ Xenodan believes entirely in doing the right thing even if that winds up damning
 
 ### Powers and Abilities
 
-'Only the dead fight fair.'
+> 'Only the dead fight fair.'
 
 Utilizing technology and conventional weapons as well as using the Force to supplement what those can't replicate Xenodan fights unpredictably and ruthlessly.
 
