@@ -18,6 +18,8 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Branyx "Kreed" Nopur](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Kreed)
 
+[Nuhunar Ki Senaar](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Nuhunar)
+
 [Rhyme](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Rhyme)
 
 [Sigil Eldaki](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sigil-Eldaki)
