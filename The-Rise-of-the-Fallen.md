@@ -1,5 +1,5 @@
-
-# The Rise of the Fallen - 427 ABY
+# The Rise of the Fallen & Xion vs Daelan
+c. 427 ABY
 *Overlaps with season 1.*
 
 There was a great burst of Force energy that all Jedi and Sith felt.
@@ -22,13 +22,15 @@ Continued from Season 1:
 
 >> How did Xion get captured again? <<
 
-Meanwhile in the Core, Deus brings Daelan and Xion before the Jedi Council and the Republic Senate.
-The Senate is outraged that Deus has brought Xion, the scourge of the galaxy, within the senate halls.
+Meanwhile in the Core, Deus (who has been gaining political power in Republic politics) brings Daelan and Xion before the Jedi Council and the Republic Senate.
+The Senate is outraged that Deus has brought Xion, the scourge of the galaxy, within the senate halls. Deus claims to have brought them as an offering. Two of the main causes of conflict in the galaxy, now before the senate for judgement.
 
 The Senate and Deus set up a fight between Daelan and Xion: a duel to the death.
 Izen was upset with Daelan about the duel to the death.
 
 In addition, the Jedi and Sith agree to a truce until the brother and sister are dead.
+
+Deus uses this moment to help secure himself as a protector and peace bringer to the galaxy, all but cementing his hold over the galaxy.
 
 ~~
 
@@ -36,7 +38,7 @@ Originally the Jedi and Sith thought only the Brother was harassing the galaxy.
 It wasn't long until Xion, Daelan and Lezeran and some of their underlings went to an unnamed planet and met the Sister.
 Xion and Daelan told the others to flee and tell Izen there were two Force beings. The Sister overwhelmed the small force. Xion couldn't touch the sister. Daelan took a large sabers slice to the chest from the Sister.
 
-Xion and Daelan found shelter in cave. Xion and Daelan begin to form a bond. Daelan is healed by Xion's magics. Xion proceeds to tell Daelan about her daughter, Nathyra. Kreed has been watching her for 3-4 years. Daelan isn't sure how he had missed that with his precognition abilities. Xion wants to know if she can be redeemed. Daelan says no.
+Xion and Daelan found shelter in a cave. Xion and Daelan begin to form a bond. Daelan is healed by Xion's magic. Xion proceeds to tell Daelan about her daughter, Nathyra. Kreed has been watching her for 3-4 years. Daelan isn't sure how he had missed that with his precognition abilities. Xion wants to know if she can be redeemed. Daelan says no.
 
 The remainder of Xion and Daelan's forces reach Izen who learns that both had been left on the planet alone. Having heard nothing from the two for several days, Kreed, Izen, and Sigil go to the unnamed planet.
 
@@ -48,7 +50,7 @@ Meanwhile, Draeda and Xion have a talk. Xion can't trust Draeda, who is going in
 
 ~~
 
-During truce Jedi and Sith get to know each other better. Some learn that they are not so different.
+During the truce Jedi and Sith get to know each other better. Some learn that they are not so different.
 
 The final battle with the Brother came quicker than anyone expected. During the momentous fight, the Jedi and Sith group (lead by the Jedi) use Force light on the Brother. While weakened from the overwhelming Light energy, Izen strikes the final blow against the Brother, annihilating him.
 
@@ -66,20 +68,23 @@ Draeda and Xion meet in secret again. Xion wants Draeda to be her second in the 
 
 ~~
 
-The infamous duel to the death between Daelan and Xion is at hand. On Geonosis(?), Xion and Daelan prepare for battle. Although forbidden to be there, several Jedi are hidden among the spectators: Izen, Khairyn, and Sigil. Kreed is there as well, however after Draeda's refusal to fight, he will not be participating in the duel.
+The infamous duel to the death between Daelan and Xion is at hand. On Geonosis(?), Xion and Daelan prepare for battle. Although forbidden to be there, several Jedi are hidden among the spectators: Izen, Khairyn, Yathel, and Sigil. Kreed is there as well, however after Draeda's refusal to fight, he will not be participating in the duel.
 
-The duel begins and it is ferocious. Both combatants are the height of their powers. Eventually they disarm each other's lightsabers, resulting in a battle of Teras Kasi, of which Daelan is the greater master. He strikes Xion square in the chest with his Shatterpoint technique, killing the witch outright.
+The duel begins and it is ferocious. Eventually they disarm each other's lightsabers, resulting in a battle of Teras Kasi, of which Daelan is the greater master. He strikes Xion square in the chest with his Shatterpoint technique, killing the witch outright.
 
-With Daelan victorious, Deus claims his prize: Xion's body. He sends it off to be flayed. A trophy to hang in his throne room. During the process, Shadow takes a piece of Xion's cheek, one cover with Nightsister tattoos.
+With Daelan victorious, Deus claims his prize: Xion's body. He sends it off to be flayed. A trophy to hang in his throne room. During the process, Shadow takes a piece of Xion's cheek, one covered with Nightsister tattoos.
 
 Several of Xion's acolytes attempt to retrieve her body. Savage does as well. In the confusion, the acolytes perform a resurrection ritual, reviving Xion... sans skin.
+
+During a Senate meeting, Deus makes his proclamation that he has brought peace and order to the galaxy. The Banking Clans and Trade Federation throw their powers behind Deus. Deus orders his troops to wipe out those senators that do not follow his vision and assumes the role of God Emperor of the Galaxy.
 
 ~~
 
 There is a 1.5 year time skip.
 The Order (in real life) has grown in size. New members are oriented, trained and prepared to enter into RP.
 
+~~
 
-Xion, having lost some of her powers from being flooded with light by the Sister, having the Sith turn their backs on her in favor of Savage, and the physical trauma of fighting and losing to Daelan, comes to the Jedi for help. Xion is given time to heal.
+Xion, having lost some of her powers from being flooded with light by the Sister, having the Sith turn their backs on her in favor of Lord Savage, and the physical trauma of fighting and losing to Daelan, comes to the Jedi for help. Xion is given time to heal.
 
 ~~
