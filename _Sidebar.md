@@ -24,7 +24,7 @@
 
 [Season 1: The War of the Storms](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-War-of-the-Storms)
 
-[Season 2: The Rise of the Fallen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Rise-of-the-Fallen)
+[Season 2: The Rise of the Fallen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Rise-of-the-Fallen-&-Xion-vs-Daelan)
 
 [Season 3: The Apexium Invasion](https://github.com/TheOrderMSU/TheOrderMSU/wiki/The-Apexium-Invasion) - semi-canonical
 
