@@ -1,5 +1,6 @@
 # The Rise of the Fallen & Xion vs Daelan
 c. 427 ABY
+
 *Overlaps with season 1.*
 
 There was a great burst of Force energy that all Jedi and Sith felt.
