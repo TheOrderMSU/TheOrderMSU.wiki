@@ -2,6 +2,10 @@
 
 ***
 
+Covid information: [Covid]()
+
+***
+
 [Jedi](https://github.com/TheOrderMSU/TheOrderMSU/wiki/jedi)
 
 [Sith](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Sith)
