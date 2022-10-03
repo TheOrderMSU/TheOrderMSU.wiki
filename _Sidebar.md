@@ -2,7 +2,7 @@
 
 ***
 
-Covid information and MSU: [Covid](https://moreheadstate.edu/about-msu/covid-19/)
+[Covid information and MSU](https://moreheadstate.edu/about-msu/covid-19/)
 
 ***
 
