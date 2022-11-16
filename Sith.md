@@ -10,6 +10,8 @@ The Sith are split into several divisive groups and war among themselves and wit
 
 [Draeda Drekondas](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Draeda)
 
+[Isogild]()
+
 [Mugen](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Aeryn-Thall-(Mugen)), see [Aeryn Thall](https://github.com/TheOrderMSU/TheOrderMSU/wiki/Aeryn-Thall-(Mugen))
 
 [UnnValdr](https://github.com/TheOrderMSU/TheOrderMSU/wiki/UnnValdr)
